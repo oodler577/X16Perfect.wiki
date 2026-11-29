@@ -1,6 +1,6 @@
 # Keyboard Reference
 
-These keys apply to the X16Perfect Beta. Hold the modifier while pressing the next key in a combination.
+These keys apply to the X16Perfect 0.1.0 release. See [Development Build](Development-Build) for the newer keyboard workflows. Hold the modifier while pressing the next key in a combination.
 
 | Key | Action |
 | --- | --- |
@@ -26,7 +26,7 @@ These keys apply to the X16Perfect Beta. Hold the modifier while pressing the ne
 
 The original color-coded cutout is a historical reference for DOS. In WordPerfect 5.1 DOS, press **F3 twice** to see the on-screen template. [Original WordPerfect 5.1 DOS Reference Manual](https://mendelson.org/wpdos/WPDOS51Reference.pdf)
 
-| Command | X16Perfect Beta | WordPerfect 5.1 DOS |
+| Command | X16Perfect 0.1.0 | WordPerfect 5.1 DOS |
 | --- | --- | --- |
 | Replace | Shift+F2, one match | Alt+F2 |
 | Backward search | Pending | Shift+F2 |
