@@ -1,6 +1,6 @@
 # Development build
 
-The master branch includes a DOS workflow update after the 0.1.0 release. Download the **X16Perfect** artifact from the build run and use the Windows ZIP inside it. Follow the Windows layout in [Getting Started](Getting-Started). [Build and package run](https://github.com/oodler577/X16Perfect/actions/runs/46244404389)
+The master branch includes a DOS workflow update after the 0.1.0 release. Download the **X16Perfect** artifact from the build run and use the Windows ZIP inside it. Follow the Windows layout in [Getting Started](Getting-Started). [Build and package run](https://github.com/oodler577/X16Perfect/actions/runs/46244756506)
 
 | Workflow | Development build |
 | --- | --- |
