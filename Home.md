@@ -2,7 +2,7 @@
 
 X16Perfect is a native 65C02 editor for the Commander X16. It reads and writes a subset of WordPerfect 5.x documents. WordPerfect 5.1 Plus for DOS is the reference for keyboard behavior and file exchange.
 
-**Start here.** Download the Beta 2 ZIP, run X16Perfect, and press **Shift+F10** from a blank document. Type `GUIDE.WPD` and press **Enter** to read the quick start inside the editor. [Releases](https://github.com/oodler577/X16Perfect/releases)
+**Start here.** Download the 0.2.0 Windows ZIP, run X16Perfect, and press **Shift+F10** from a blank document. Type `GUIDE.WPD` and press **Enter** to read the quick start inside the editor. [Releases](https://github.com/oodler577/X16Perfect/releases/tag/v0.2.0)
 
 | I want to | Go to |
 | --- | --- |

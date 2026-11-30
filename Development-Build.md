@@ -1,8 +1,8 @@
-# Development build
+# 0.2.0 workflows
 
-The master branch includes a DOS workflow update after the 0.1.0 release. Download the **X16Perfect** artifact from the build run and use the Windows ZIP inside it. Follow the Windows layout in [Getting Started](Getting-Started). [Build and package run](https://github.com/oodler577/X16Perfect/actions/runs/46245378423)
+Download the Windows ZIP or standalone PRG. Follow the Windows layout in [Getting Started](Getting-Started). [X16Perfect 0.2.0](https://github.com/oodler577/X16Perfect/releases/tag/v0.2.0)
 
-| Workflow | Development build |
+| Workflow | 0.2.0 |
 | --- | --- |
 | Forward search | **F2**. Type a term and press **F2** to start. Press **F2** twice from the editor to repeat using the previous term. |
 | Backward search | **Shift+F2**, then the search term and **F2**. |
